@@ -31,3 +31,6 @@ reports/
 .netlify
 
 docs/
+
+# TypeScript build info
+tsconfig.tsbuildinfo
