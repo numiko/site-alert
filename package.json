@@ -24,7 +24,6 @@
     "test:coverage": "vitest --coverage",
     "test:ci": "vitest --run --reporter junit --outputFile ./reports/results.xml --coverage.enabled --coverage.include lib --coverage.reporter=html --coverage.reportsDirectory ./reports/",
     "generate-docs": "typedoc lib/SiteAlert.ts",
-    "deploy-docs": "netlify deploy --dir=docs --site=28fa2842-7a64-4934-b8d5-c5c517f9bb11 --alias=v$(node -p \"require('./package.json').version\") && netlify deploy --dir=docs --site=28fa2842-7a64-4934-b8d5-c5c517f9bb11 --prod",
     "release": "release-it"
   },
   "main": "./dist/SiteAlert.umd.js",
@@ -54,7 +53,6 @@
     "eslint": "^10.15.0",
     "globals": "^17.10.0",
     "happy-dom": "^21.0.4",
-    "netlify-cli": "^27.16.2",
     "release-it": "^21.0.2",
     "typedoc": "^0.28.20",
     "typescript": "^6.0.3",
@@ -90,8 +88,7 @@
       ],
       "after:bump": [
         "npm run generate-docs",
-        "npm run build",
-        "npm run deploy-docs"
+        "npm run build"
       ]
     }
   }
