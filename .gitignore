@@ -27,9 +27,7 @@ coverage/*
 # Ignore test reports
 reports/
 
-# Local Netlify folder
-.netlify
-
+# Ignore docs
 docs/
 
 # TypeScript build info
